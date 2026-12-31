@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flavours — PULP</title>
+<meta name="description" content="Three PULP shakes: Sour Cherry Chunk, Mango Splinter and Blue Hour Berry. Whole fruit, ground thick, poured cold.">
+<meta name="theme-color" content="#dcebf0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="straw-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e84a6f"/>
+      <stop offset="1" stop-color="#a8174e"/>
+    </linearGradient>
+    <linearGradient id="berry-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6156ad"/>
+      <stop offset="1" stop-color="#282a63"/>
+    </linearGradient>
+    <linearGradient id="leaf-g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9a34"/>
+      <stop offset="1" stop-color="#c6e04b"/>
+    </linearGradient>
+    <linearGradient id="shake-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c61d5c"/>
+      <stop offset="1" stop-color="#7d1038"/>
+    </linearGradient>
+  </defs>
+
+  <symbol id="s-mark" viewBox="0 0 640 300">
+    <g fill="none" stroke="var(--mk-1,#f1786f)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-2.4 110 150)">
+        <path d="M52 48 L52 252"/>
+        <path d="M52 66 L104 66 C152 66 162 86 162 116 C162 146 142 160 104 160 L52 160"/>
+      </g>
+      <g transform="rotate(1.4 262 160)">
+        <path d="M222 56 L222 224 C222 252 235 264 262 264 C289 264 302 252 302 224 L302 56"/>
+      </g>
+      <g transform="rotate(-1.8 396 150)">
+        <path d="M356 56 L356 250"/>
+        <path d="M356 250 L436 250"/>
+      </g>
+      <g transform="rotate(2.6 545 150)">
+        <path d="M490 48 L490 252"/>
+        <path d="M490 66 L542 66 C590 66 600 86 600 116 C600 146 580 160 542 160 L490 160"/>
+      </g>
+    </g>
+    <path d="M237 96 L287 76 L287 222 C287 244 276 251 262 251 C248 251 237 244 237 222 Z" fill="var(--mk-2,#c61d5c)"/>
+    <path d="M247 112 L247 214" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="7" stroke-linecap="round"/>
+    <path d="M302 54 C300 30 306 18 324 14" fill="none" stroke="var(--mk-3,#7c9a34)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M316 40 C318 16 340 2 368 6 C388 10 398 22 394 34 C376 46 342 48 316 40 Z" fill="var(--mk-3,#7c9a34)"/>
+    <path d="M324 34 C344 20 366 14 388 18" fill="none" stroke="#e4f0a2" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="s-can" viewBox="0 0 200 360">
+    <defs>
+      <linearGradient id="can-shade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".18"/>
+        <stop offset=".38" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".3"/>
+      </linearGradient>
+    </defs>
+    <rect x="20" y="32" width="160" height="298" rx="16" fill="var(--c1,#f1786f)"/>
+    <rect x="20" y="32" width="160" height="298" rx="16" fill="url(#can-shade)"/>
+    <ellipse cx="100" cy="32" rx="80" ry="13" fill="#fff" opacity=".34"/>
+    <ellipse cx="100" cy="32" rx="63" ry="7" fill="#221018" opacity=".22"/>
+    <rect x="34" y="52" width="16" height="256" rx="8" fill="#fff" opacity=".26"/>
+    <rect x="150" y="52" width="12" height="256" rx="6" fill="#221018" opacity=".12"/>
+    <use href="#s-mark" transform="translate(100 182) rotate(-90) scale(0.24) translate(-320 -150)" style="--mk-1:#fff;--mk-2:#fff;--mk-3:#fff"/>
+    <ellipse cx="100" cy="320" rx="72" ry="10" fill="var(--c2,#a8174e)" opacity=".38"/>
+    <circle cx="42" cy="130" r="4" fill="#fff" opacity=".4"/>
+    <circle cx="46" cy="202" r="3" fill="#fff" opacity=".34"/>
+    <circle cx="39" cy="262" r="5" fill="#fff" opacity=".3"/>
+  </symbol>
+
+  <symbol id="s-bottle" viewBox="0 0 220 470">
+    <clipPath id="bottle-clip">
+      <path d="M34 156 C34 130 56 118 84 118 L84 74 L136 74 L136 118 C164 118 186 130 186 156 L186 380 C186 412 160 438 110 438 C60 438 34 412 34 380 Z"/>
+    </clipPath>
+    <g clip-path="url(#bottle-clip)">
+      <rect x="26" y="104" width="170" height="180" fill="url(#shake-g)"/>
+      <rect x="26" y="272" width="170" height="180" fill="#f4e7cb"/>
+      <path d="M26 278 C58 258 92 296 130 274 C158 258 178 282 196 268 L196 298 L26 298 Z" fill="#f4e7cb"/>
+      <rect x="34" y="130" width="12" height="300" rx="6" fill="#fff" opacity=".38"/>
+      <use href="#s-mark" transform="translate(110 192) rotate(-90) scale(0.19) translate(-320 -150)" style="--mk-1:#fff;--mk-2:#fff;--mk-3:#fff"/>
+    </g>
+    <path d="M34 156 C34 130 56 118 84 118 L84 74 L136 74 L136 118 C164 118 186 130 186 156 L186 380 C186 412 160 438 110 438 C60 438 34 412 34 380 Z" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+    <path d="M52 176 L52 372" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="10" stroke-linecap="round"/>
+    <rect x="76" y="42" width="68" height="38" rx="10" fill="var(--cap,#f7a69f)"/>
+    <rect x="85" y="49" width="12" height="24" rx="6" fill="#fff" opacity=".45"/>
+    <ellipse cx="110" cy="444" rx="64" ry="8" fill="#000" opacity=".2"/>
+  </symbol>
+
+  <symbol id="s-strawberry" viewBox="0 0 240 260">
+    <path d="M120 246 C88 218 58 168 52 124 C46 84 78 62 120 62 C162 62 194 84 188 124 C182 168 152 218 120 246 Z" fill="url(#straw-g)"/>
+    <g fill="#fff3c4" opacity=".72">
+      <ellipse cx="100" cy="112" rx="4" ry="6" transform="rotate(-12 100 112)"/>
+      <ellipse cx="141" cy="122" rx="4" ry="6" transform="rotate(10 141 122)"/>
+      <ellipse cx="86" cy="148" rx="4" ry="6" transform="rotate(-16 86 148)"/>
+      <ellipse cx="128" cy="156" rx="4" ry="6" transform="rotate(6 128 156)"/>
+      <ellipse cx="163" cy="142" rx="4" ry="6" transform="rotate(14 163 142)"/>
+      <ellipse cx="108" cy="184" rx="4" ry="6" transform="rotate(-8 108 184)"/>
+      <ellipse cx="146" cy="182" rx="4" ry="6" transform="rotate(12 146 182)"/>
+      <ellipse cx="96" cy="206" rx="4" ry="6" transform="rotate(-10 96 206)"/>
+      <ellipse cx="126" cy="216" rx="4" ry="6" transform="rotate(4 126 216)"/>
+    </g>
+    <ellipse cx="92" cy="122" rx="12" ry="22" transform="rotate(-18 92 122)" fill="#fff" opacity=".26"/>
+    <path d="M120 68 L100 34 L118 50 L120 18 L138 50 L156 34 L140 68 Z" fill="#7c9a34"/>
+    <path d="M120 68 L110 42 L120 30 L130 42 L120 68 Z" fill="#c6e04b" opacity=".85"/>
+  </symbol>
+
+  <symbol id="s-berries" viewBox="0 0 240 240">
+    <circle cx="78" cy="82" r="46" fill="url(#berry-g)"/>
+    <circle cx="174" cy="100" r="40" fill="url(#berry-g)"/>
+    <circle cx="118" cy="166" r="48" fill="url(#berry-g)"/>
+    <circle cx="54" cy="184" r="30" fill="url(#berry-g)"/>
+    <g fill="#1d1c4e" opacity=".85">
+      <path d="M78 30 L72 48 L63 46 L71 58 L69 74 L78 63 L88 74 L86 57 L94 46 L85 48 Z"/>
+      <path d="M174 54 L169 68 L162 67 L168 76 L167 88 L174 80 L181 88 L179 75 L185 67 L178 68 Z"/>
+      <path d="M118 112 L111 132 L102 130 L110 143 L108 160 L118 148 L128 160 L126 142 L134 130 L125 132 Z"/>
+      <path d="M54 148 L49 162 L43 161 L49 170 L48 181 L54 173 L61 181 L59 169 L65 161 L59 162 Z"/>
+    </g>
+    <g fill="#fff" opacity=".3">
+      <ellipse cx="60" cy="74" rx="9" ry="12" transform="rotate(-24 60 74)"/>
+      <ellipse cx="160" cy="92" rx="7" ry="10" transform="rotate(-20 160 92)"/>
+      <ellipse cx="100" cy="158" rx="9" ry="12" transform="rotate(-24 100 158)"/>
+    </g>
+  </symbol>
+
+  <symbol id="s-lime" viewBox="0 0 220 220">
+    <circle cx="110" cy="110" r="100" fill="#c6e04b"/>
+    <circle cx="110" cy="110" r="88" fill="#e4f0a2"/>
+    <g stroke="#f7fbdf" stroke-width="9" stroke-linecap="round">
+      <path d="M110 110 L110 30"/>
+      <path d="M110 110 L166 54"/>
+      <path d="M110 110 L190 110"/>
+      <path d="M110 110 L166 166"/>
+      <path d="M110 110 L110 190"/>
+      <path d="M110 110 L54 166"/>
+      <path d="M110 110 L30 110"/>
+      <path d="M110 110 L54 54"/>
+    </g>
+    <circle cx="110" cy="110" r="18" fill="#dfee9c"/>
+    <circle cx="110" cy="110" r="100" fill="none" stroke="#7c9a34" stroke-width="7"/>
+    <ellipse cx="78" cy="72" rx="16" ry="10" transform="rotate(-35 78 72)" fill="#fff" opacity=".45"/>
+  </symbol>
+
+  <symbol id="s-leaf" viewBox="0 0 240 260">
+    <path d="M38 250 C56 194 74 142 108 98" fill="none" stroke="#7c9a34" stroke-width="9" stroke-linecap="round"/>
+    <path d="M108 98 C110 58 138 24 184 12 C210 6 230 14 234 28 C218 54 170 82 116 98 Z" fill="url(#leaf-g)"/>
+    <path d="M116 94 C142 70 176 46 220 24" fill="none" stroke="#e4f0a2" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="pour-out" aria-hidden="true">
+  <div class="pour-out__panel"></div>
+  <div class="pour-out__panel"></div>
+  <div class="pour-out__panel"></div>
+</div>
+
+<header class="top">
+  <a href="index.html" aria-label="PULP home">
+    <svg class="top__mark" viewBox="0 0 640 300"><use href="#s-mark"/></svg>
+  </a>
+  <nav class="top__nav" aria-label="Sections">
+    <a class="pill-link" href="flavours.html" aria-current="page">Flavours</a>
+    <a class="pill-link" href="story.html">Story</a>
+    <a class="pill-link" href="index.html#find-us">Find us</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="field field--ice page-head" aria-labelledby="lineup-title">
+    <div class="wrap page-head__grid">
+      <h2 class="display t1 rise" id="lineup-title">The line-up</h2>
+      <p class="lede rise">Three bottles, three moods. All of them whole fruit, ground thick, poured at two degrees. What's on the counter depends on what came in from the market that morning.</p>
+    </div>
+  </section>
+
+  <section class="field field--berry flavour-block" id="cherry" aria-labelledby="cherry-title">
+    <div class="pour" style="--pour-from: var(--ice)">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0 0 H1440 V40 C1320 72 1200 8 1080 40 C960 72 840 8 720 40 C600 72 480 8 360 40 C240 72 120 8 0 40 Z"/></svg>
+    </div>
+
+    <div class="wrap flavour-block__grid">
+      <div class="flavour-block__copy">
+        <h2 class="display t2 rise" id="cherry-title">Sour Cherry Chunk</h2>
+        <p class="lede rise">Cherries come out of the cold room and get pitted by hand before six. Ground slow, so the skins break into dark little shards instead of disappearing. It drinks tart and stays tart as it warms — the one the regulars order twice.</p>
+        <div class="tasting rise">
+          <div class="tasting__item"><b>Texture</b><span>Thick, with shards</span></div>
+          <div class="tasting__item"><b>Fruit</b><span>Sour cherry, whole</span></div>
+          <div class="tasting__item"><b>Finish</b><span>Tart, very cold</span></div>
+        </div>
+      </div>
+      <div class="flavour-block__art rise">
+        <svg class="can" viewBox="0 0 200 360" style="--c1:#c61d5c;--c2:#6b0a2f" role="img" aria-label="Sour Cherry Chunk can"><use href="#s-can"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--lime flavour-block" id="mango" aria-labelledby="mango-title">
+    <div class="pour" style="--pour-from: var(--berry)">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0 0 H1440 V40 C1320 72 1200 8 1080 40 C960 72 840 8 720 40 C600 72 480 8 360 40 C240 72 120 8 0 40 Z"/></svg>
+    </div>
+
+    <div class="wrap flavour-block__grid">
+      <div class="flavour-block__copy">
+        <h2 class="display t2 rise" id="mango-title">Mango Splinter</h2>
+        <p class="lede rise">Alphonso mango torn rather than blended, so slivers of flesh still turn up at the bottom of the bottle. Cream underneath, fruit on top. It looks like a sunrise and tastes like the last hot afternoon of the season.</p>
+        <div class="tasting rise">
+          <div class="tasting__item"><b>Texture</b><span>Silky, splintered</span></div>
+          <div class="tasting__item"><b>Fruit</b><span>Alphonso mango</span></div>
+          <div class="tasting__item"><b>Finish</b><span>Sunny, soft</span></div>
+        </div>
+      </div>
+      <div class="flavour-block__art rise">
+        <svg class="can" viewBox="0 0 200 360" style="--c1:#f6c25a;--c2:#f1786f" role="img" aria-label="Mango Splinter can"><use href="#s-can"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--pale flavour-block" id="blue" aria-labelledby="blue-title">
+    <div class="pour" style="--pour-from: var(--lime)">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0 0 H1440 V40 C1320 72 1200 8 1080 40 C960 72 840 8 720 40 C600 72 480 8 360 40 C240 72 120 8 0 40 Z"/></svg>
+    </div>
+
+    <svg class="fruit fruit--berries" viewBox="0 0 240 240" aria-hidden="true" style="right: 6vw; top: 22%; width: clamp(64px, 9vw, 150px)"><use href="#s-berries"/></svg>
+
+    <div class="wrap flavour-block__grid">
+      <div class="flavour-block__copy">
+        <h2 class="display t2 rise" id="blue-title">Blue Hour Berry</h2>
+        <p class="lede rise">Wild blueberries and blackberries ground with toasted oat, which turns the whole thing a cold violet. Grainy enough that you feel it in your teeth. The one you want at six, when the day has already been too long.</p>
+        <div class="tasting rise">
+          <div class="tasting__item"><b>Texture</b><span>Velvet, grainy</span></div>
+          <div class="tasting__item"><b>Fruit</b><span>Wild blueberry, blackberry</span></div>
+          <div class="tasting__item"><b>Finish</b><span>Deep, cold</span></div>
+        </div>
+      </div>
+      <div class="flavour-block__art rise">
+        <svg class="can" viewBox="0 0 200 360" style="--c1:#7b74c9;--c2:#2c2e6b" role="img" aria-label="Blue Hour Berry can"><use href="#s-can"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--coral flavour-block" aria-labelledby="flight-title" style="min-height:auto">
+    <div class="pour" style="--pour-from: var(--ice-pale)">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0 0 H1440 V40 C1320 72 1200 8 1080 40 C960 72 840 8 720 40 C600 72 480 8 360 40 C240 72 120 8 0 40 Z"/></svg>
+    </div>
+
+    <div class="wrap" style="display:grid; gap:26px">
+      <h2 class="display t2 rise" id="flight-title" style="max-width:16ch">Take the flight: all three, 250&nbsp;ml each.</h2>
+      <p class="lede rise">Line them up, decide slowly, argue about which is best. It's a good way to spend a Saturday. Bring the empties back on Monday.</p>
+      <p class="rise"><a class="pill-link" href="index.html#find-us" style="font-weight:700; font-size:1.05rem">Where to find us</a></p>
+    </div>
+  </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
