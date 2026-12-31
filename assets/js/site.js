@@ -189,6 +189,20 @@
         { passive: true }
       );
     }
+
+    /* scroll speed turns into motion blur on the floating fruit */
+    if (lenis && fruit.length) {
+      var baseBlur = fruit.map(function (el) {
+        return parseFloat(el.getAttribute("data-blur") || "0");
+      });
+      gsap.ticker.add(function () {
+        var k = Math.min(Math.abs(lenis.velocity || 0) / 38, 1);
+        for (var i = 0; i < fruit.length; i++) {
+          var b = baseBlur[i] + k * (i + 1) * 2.4;
+          fruit[i].style.filter = "blur(" + b.toFixed(2) + "px)";
+        }
+      });
+    }
   }
 
   /* ---------- scroll reveals: content rises out of a liquid edge ---------- */

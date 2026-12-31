@@ -243,9 +243,9 @@ input:focus-visible {
 .top__mark {
   width: 88px;
   height: auto;
-  --mk-1: var(--coral);
-  --mk-2: var(--coral);
-  --mk-3: var(--olive);
+  aspect-ratio: 419 / 348;
+  object-fit: cover;
+  border-radius: 14px;
 }
 
 .top--light .top__mark {
@@ -303,10 +303,45 @@ input:focus-visible {
   text-align: center;
 }
 
-.hero__mark {
+.hero__mark--real {
   width: min(86vw, 1080px);
+  aspect-ratio: 419 / 348;
+  object-fit: cover;
+  object-position: center;
+  border-radius: clamp(18px, 3vw, 42px);
   filter: drop-shadow(0 34px 46px rgba(107, 10, 47, 0.14));
 }
+
+/* crops of the brand kit photograph — each one shows a different real product */
+.crop {
+  background-image: url("../References/IMG_0909.jpeg");
+  background-repeat: no-repeat;
+  background-color: var(--ice);
+  border-radius: 24px;
+  box-shadow: 0 30px 46px rgba(34, 16, 24, 0.22);
+  background-size: 200% auto;
+}
+
+.crop-bottle {
+  background-position: 0% 20%;
+  aspect-ratio: 4 / 5;
+}
+
+.crop-pour {
+  background-position: 25% 20%;
+  aspect-ratio: 4 / 5;
+}
+
+.crop-cooler {
+  background-position: 0% 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.crop-store {
+  background-position: 100% 9%;
+  aspect-ratio: 5 / 4;
+}
+
 
 .hero__under {
   display: grid;
@@ -321,11 +356,15 @@ input:focus-visible {
   color: rgba(34, 16, 24, 0.78);
 }
 
-/* floating fruit */
+/* floating fruit — real photographs, cropped round, held at different depths */
 .fruit {
   position: absolute;
   pointer-events: none;
-  will-change: transform;
+  will-change: transform, filter;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 .fruit--straw {
@@ -333,7 +372,7 @@ input:focus-visible {
   left: 4vw;
   top: 12%;
   transform: rotate(-14deg);
-  filter: drop-shadow(0 26px 26px rgba(107, 10, 47, 0.18));
+  box-shadow: 0 26px 26px rgba(107, 10, 47, 0.18);
 }
 
 .fruit--berries {
@@ -341,7 +380,7 @@ input:focus-visible {
   right: 3vw;
   top: 16%;
   transform: rotate(9deg);
-  filter: drop-shadow(0 24px 30px rgba(40, 44, 120, 0.18));
+  box-shadow: 0 24px 30px rgba(40, 44, 120, 0.18);
 }
 
 .fruit--lime {
@@ -349,7 +388,7 @@ input:focus-visible {
   left: 9vw;
   bottom: 14%;
   transform: rotate(-8deg);
-  filter: drop-shadow(0 30px 30px rgba(124, 154, 52, 0.22));
+  box-shadow: 0 30px 30px rgba(124, 154, 52, 0.22);
 }
 
 .fruit--leaf {
@@ -357,7 +396,10 @@ input:focus-visible {
   right: 13vw;
   bottom: 19%;
   transform: rotate(16deg);
+  border-radius: 22px;
+  aspect-ratio: 256 / 249;
   opacity: 0.95;
+  box-shadow: 0 18px 26px rgba(34, 16, 24, 0.12);
 }
 
 .blur-blob {
@@ -617,6 +659,13 @@ input:focus-visible {
   filter: drop-shadow(0 30px 34px rgba(34, 16, 24, 0.22));
 }
 
+.can-figure--photo {
+  aspect-ratio: 2120 / 1189;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+}
+
 /* ---------- storefront ---------- */
 
 .store__inner {
@@ -666,10 +715,13 @@ input:focus-visible {
 
 .lime-slice--store {
   position: absolute;
-  width: min(30vw, 170px);
+  width: min(36vw, 190px);
   left: -4%;
   bottom: 6%;
-  transform: rotate(-16deg);
+  aspect-ratio: 900 / 600;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: rotate(-12deg);
   filter: drop-shadow(0 22px 22px rgba(34, 16, 24, 0.18));
 }
 
@@ -769,11 +821,14 @@ input:focus-visible {
 }
 
 .footer__mark {
-  width: min(96vw, 1560px);
+  width: min(72vw, 720px);
+  height: auto;
   margin: 0 auto;
-  color: var(--coral);
-  opacity: 0.9;
-  transform: translateY(12%);
+  aspect-ratio: 419 / 348;
+  object-fit: cover;
+  border-radius: clamp(20px, 3vw, 48px);
+  opacity: 0.94;
+  transform: translateY(10%);
 }
 
 .footer__fine {
@@ -874,6 +929,27 @@ input:focus-visible {
 .flavour-block__art .can {
   width: min(52vw, 300px);
   filter: drop-shadow(0 50px 50px rgba(34, 16, 24, 0.3));
+}
+
+.flavour-photo {
+  width: min(58vw, 420px) !important;
+  border-radius: 28px;
+  box-shadow: 0 44px 64px rgba(34, 16, 24, 0.3);
+}
+
+.store__can.crop {
+  width: min(60vw, 420px);
+}
+
+.bottle-art.crop {
+  width: min(72vw, 360px);
+}
+
+.fruit-photo {
+  aspect-ratio: 900 / 600;
+  object-fit: cover;
+  border-radius: 24px;
+  filter: drop-shadow(0 24px 28px rgba(34, 16, 24, 0.18));
 }
 
 .flavour-block .t2 {
@@ -998,6 +1074,10 @@ input:focus-visible {
     width: min(56vw, 260px);
   }
 
+  .manifesto__bottle .product-photo {
+    width: min(84vw, 520px);
+  }
+
   .footer__links {
     justify-items: start;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1045,6 +1125,10 @@ input:focus-visible {
 
   .store__can {
     width: min(58vw, 220px);
+  }
+
+  .store__can.product-photo {
+    width: min(82vw, 420px);
   }
 }
 
